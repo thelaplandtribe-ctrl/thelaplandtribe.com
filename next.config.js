@@ -17,23 +17,6 @@ const nextConfig = {
         permanent: true,
       },
 
-      // Affiches Shopify absentes du catalogue local → fallback collection
-      {
-        source: "/products/vinter-ren",
-        destination: "/collections/affiches-murales",
-        permanent: true,
-      },
-      {
-        source: "/products/gamla-lappland",
-        destination: "/collections/affiches-murales",
-        permanent: true,
-      },
-      {
-        source: "/products/vinterdrom",
-        destination: "/collections/affiches-murales",
-        permanent: true,
-      },
-
       // Anciennes formes d'URL / alias défensifs
       { source: "/blog", destination: "/blogs/infos", permanent: true },
       {
@@ -44,12 +27,22 @@ const nextConfig = {
       { source: "/blogs", destination: "/blogs/infos", permanent: true },
       {
         source: "/collections",
-        destination: "/collections/affiches-murales",
+        destination: "/collections/e-books",
+        permanent: true,
+      },
+      {
+        source: "/collections/affiches-murales",
+        destination: "/collections/e-books",
+        permanent: true,
+      },
+      {
+        source: "/collections/affiches-murales/:slug*",
+        destination: "/collections/e-books",
         permanent: true,
       },
       {
         source: "/products",
-        destination: "/collections/affiches-murales",
+        destination: "/collections/e-books",
         permanent: true,
       },
 
@@ -65,7 +58,7 @@ const nextConfig = {
       { source: "/search.json", destination: "/search", permanent: true },
       {
         source: "/products.json",
-        destination: "/collections/affiches-murales",
+        destination: "/collections/e-books",
         permanent: true,
       },
     ];

@@ -43,11 +43,11 @@ export default function CommandeConfirmeePage() {
 
         <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
           <Link
-            href="/collections/affiches-murales"
+            href="/collections/e-books"
             className="bg-forest hover:bg-[#33503F] text-white text-[13px] font-semibold tracking-[0.1em] px-7 py-4 transition-colors inline-flex items-center justify-center gap-2"
           >
             <i className="ti ti-arrow-left" aria-hidden="true" />
-            RETOUR À LA BOUTIQUE
+            RETOUR AUX E-BOOKS
           </Link>
           <Link
             href="/blogs/infos"

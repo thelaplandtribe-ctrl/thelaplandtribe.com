@@ -14,7 +14,7 @@ type IncomingItem = {
   priceCents: number;
   quantite: number;
   image?: string | null;
-  type?: "affiche" | "ebook";
+  type?: "ebook";
   variantLabel?: string;
 };
 

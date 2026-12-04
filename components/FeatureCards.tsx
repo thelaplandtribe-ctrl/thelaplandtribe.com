@@ -20,16 +20,6 @@ const defaultCards: FeatureCard[] = [
     imageAlt: "Le blog The Lapland Tribe",
   },
   {
-    title: "Affiches murales",
-    description:
-      "Des créations inspirées des paysages nordiques : forêts, aurores, rennes, villages enneigés.",
-    linkLabel: "DÉCOUVRIR LES AFFICHES",
-    linkHref: "/collections/affiches-murales",
-    icon: "ti-photo",
-    image: "/images/cat-affiches.png",
-    imageAlt: "Affiches murales inspirées du Grand Nord",
-  },
-  {
     title: "E-books expatriation",
     description:
       "Guides pratiques pour s'installer en Suède et en Finlande : démarches, logement, budget, conseils.",
@@ -47,7 +37,7 @@ export default function FeatureCards({ cards = defaultCards }: FeatureCardsProps
   return (
     <section className="bg-cream py-12 sm:py-16 md:py-20" id="blog">
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 md:px-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 md:gap-[30px]">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 md:gap-[30px] max-w-[820px] mx-auto">
           {cards.map((card) => (
             <article
               key={card.title}

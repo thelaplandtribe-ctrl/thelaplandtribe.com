@@ -2,7 +2,6 @@ import Link from "next/link";
 
 const browseLinks = [
   { href: "/", label: "Accueil" },
-  { href: "/collections/affiches-murales", label: "Affiches murales" },
   { href: "/collections/e-books", label: "E-books" },
   { href: "/blogs/infos", label: "Blog" },
 ];

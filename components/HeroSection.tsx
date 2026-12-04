@@ -115,9 +115,9 @@ export default function HeroSection({
       la Laponie
     </>
   ),
-  description = "Récits de vie, guides arctiques, paysages nordiques, affiches murales et expériences pour préparer votre propre aventure.",
+  description = "Récits de vie, guides arctiques, paysages nordiques et expériences pour préparer votre propre aventure.",
   primaryCta = { label: "LIRE LE BLOG", href: "/blogs/infos" },
-  secondaryCta = { label: "DÉCOUVRIR LA BOUTIQUE", href: "/collections/affiches-murales" },
+  secondaryCta = { label: "DÉCOUVRIR LES E-BOOKS", href: "/collections/e-books" },
   imageAlt = "Paysage de Laponie",
 }: HeroSectionProps) {
   const [layerA, setLayerA] = useState<string>(() => getDefaultHeroImage(new Date()));

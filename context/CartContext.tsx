@@ -10,7 +10,7 @@ import {
   type ReactNode,
 } from "react";
 
-export type CartItemType = "affiche" | "ebook";
+export type CartItemType = "ebook";
 
 export type CartItem = {
   id: string;

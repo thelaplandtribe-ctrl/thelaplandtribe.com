@@ -7,7 +7,6 @@ import { useCart } from "@/context/CartContext";
 
 const links = [
   { href: "/blogs/infos", label: "BLOG" },
-  { href: "/collections/affiches-murales", label: "AFFICHES MURALES" },
   { href: "/collections/e-books", label: "E-BOOKS" },
   { href: "/pages/contact", label: "CONTACT" },
 ];

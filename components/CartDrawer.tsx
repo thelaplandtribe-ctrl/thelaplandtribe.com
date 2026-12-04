@@ -59,15 +59,15 @@ export default function CartDrawer() {
                 Votre panier est vide
               </p>
               <p className="text-sm text-[#5C6672] font-light mb-6 max-w-[260px]">
-                Découvrez les affiches et e-books pour rapporter un peu de
-                Laponie chez vous.
+                Découvrez nos e-books pour rapporter un peu de Laponie chez
+                vous.
               </p>
               <Link
-                href="/collections/affiches-murales"
+                href="/collections/e-books"
                 onClick={closeCart}
                 className="text-[12px] font-bold tracking-[0.1em] text-forest border border-forest/30 hover:bg-forest hover:text-white px-6 py-3 transition-colors"
               >
-                VOIR LA BOUTIQUE
+                VOIR LES E-BOOKS
               </Link>
             </div>
           ) : (
