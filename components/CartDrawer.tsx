@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
 import { formatPriceCents, useCart } from "@/context/CartContext";
 
 export default function CartDrawer() {
@@ -14,39 +13,6 @@ export default function CartDrawer() {
     totalCount,
     totalCents,
   } = useCart();
-  const [isLoading, setIsLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-
-  const handleCheckout = async () => {
-    setError(null);
-    setIsLoading(true);
-    try {
-      const res = await fetch("/api/checkout", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          items: items.map((it) => ({
-            id: it.id,
-            titre: it.titre,
-            priceCents: it.priceCents,
-            quantite: it.quantite,
-            image: it.image,
-            type: it.type,
-            variantLabel: it.variantLabel,
-          })),
-        }),
-      });
-      const data = await res.json();
-      if (!res.ok || !data?.url) {
-        throw new Error(data?.error || "Échec de la création de la commande.");
-      }
-      window.location.href = data.url;
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : "Une erreur est survenue.";
-      setError(msg);
-      setIsLoading(false);
-    }
-  };
 
   return (
     <>
@@ -202,24 +168,14 @@ export default function CartDrawer() {
             <p className="text-[11px] text-[#8A929C] mb-4">
               Frais de livraison calculés à l'étape suivante.
             </p>
-            {error && (
-              <div
-                role="alert"
-                className="mb-3 px-3 py-2.5 bg-[#FBECEA] border border-[#C9352B]/30 text-[#A02517] text-xs"
-              >
-                {error}
-              </div>
-            )}
             <button
-              onClick={handleCheckout}
-              disabled={isLoading}
-              className="w-full bg-ink text-cream py-4 text-sm font-semibold tracking-widest hover:bg-forest transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              disabled
+              className="w-full bg-gray-300 text-gray-500 cursor-not-allowed py-4 text-sm font-semibold tracking-widest"
             >
-              {isLoading ? "CHARGEMENT..." : "PASSER COMMANDE"}
+              BOUTIQUE TEMPORAIREMENT FERMÉE
             </button>
-            <p className="mt-3 text-center text-[11px] text-[#8A929C]">
-              Paiement sécurisé par{" "}
-              <span className="font-semibold text-ink/70">Stripe</span>
+            <p className="text-center text-xs text-soft mt-2">
+              Nous revenons très bientôt. Merci de votre patience.
             </p>
           </footer>
         )}
