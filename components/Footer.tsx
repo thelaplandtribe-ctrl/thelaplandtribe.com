@@ -57,6 +57,20 @@ export default function Footer() {
                 contact@thelaplandtribe.com
               </a>
             </p>
+
+            <div className="mt-6">
+              <h5 className="text-[11px] tracking-[0.14em] font-bold text-cream/50 mb-2">
+                NOS PROJETS
+              </h5>
+              <a
+                href="https://www.cap-laponie.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-soft hover:text-gold transition-colors text-sm"
+              >
+                Notre agence de voyage en Laponie
+              </a>
+            </div>
           </div>
 
           <div className="lg:col-span-2">
