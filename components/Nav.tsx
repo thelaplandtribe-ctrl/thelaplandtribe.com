@@ -8,6 +8,7 @@ import { useCart } from "@/context/CartContext";
 const links = [
   { href: "/blogs/infos", label: "BLOG" },
   { href: "/collections/e-books", label: "E-BOOKS" },
+  { href: "/a-propos", label: "À PROPOS" },
   { href: "/pages/contact", label: "CONTACT" },
 ];
 
